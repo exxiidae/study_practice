@@ -1,0 +1,8 @@
+node_modules/
+.expo/
+build/
+.gradle/
+local.properties
+__pycache__/
+*.pyc
+*.exe

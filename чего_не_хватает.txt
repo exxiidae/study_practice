@@ -1,0 +1,8 @@
+Добавить в папки "скрины" (в android создать ее):
+tips          - метод round_up10 и вывод с вводом 1000 10 3; отладка (Variables)
+kwork-parser  - страница заказа на Kwork
+react-native  - экран приложения
+game          - экран игры
+login         - экран входа и экран "Привет"
+android       - SDK Manager; код + панель Run; приложение на телефоне
+cpp-python    - всё есть
